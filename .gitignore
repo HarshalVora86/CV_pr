@@ -1,0 +1,13 @@
+# environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# generated / large / private files
+data/output/
+data/faces/
+*.mp4
+
+# model weights (download links are in the README)
+data/models/
+models/
