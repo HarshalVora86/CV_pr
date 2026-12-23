@@ -16,7 +16,7 @@ A single Jupyter Notebook that builds a complete computer vision pipeline. It st
 
 ## Demo Video
 
-walkthrough of the notebook, with live webcam demos and verbal explanations of each concept:
+Face + screen walkthrough of the notebook, with live webcam demos and verbal explanations of each concept:
 
 **[Watch the project explanation](https://drive.google.com/file/d/1UaHayOldO99q4d6J5e3nsjtpFxA5xKGl/view?usp=sharing)**
 
@@ -170,11 +170,7 @@ If no webcam is available, use the video fallback line that is commented in each
 ![Cropping tool](plots/cropping_tool.png)
 *Mouse cropping tool: drag to draw the box, release to crop and save.*
 
-![Webcam properties](plots/webcam_properties.png)
-*Live webcam feed with size, FPS, brightness and contrast overlaid.*
-
-![Live GUI](plots/webcam_gui.png)
-*Combined live GUI: ROI selection by mouse, filter choice and brightness/contrast by trackbars, with recording.*
+The live webcam feed (size, FPS, brightness and contrast overlay) and the combined live GUI (mouse ROI selection, filter choice and brightness/contrast by trackbars, with recording) are shown running in the [demo video](#demo-video).
 
 **Codec comparison** (795 frames, 768x576, 10 FPS):
 
