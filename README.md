@@ -6,9 +6,6 @@
 ![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8-orange)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626)
 
-**Author:** Harshal Vora
-**Course:** Deep Learning, Red & White Skill Education (Project PR 2)
-**Repository:** https://github.com/HarshalVora86/CV_pr
 
 A single Jupyter Notebook that builds a complete computer vision pipeline. It starts with classical image processing (drawing, geometric transformations, convolution filters), moves to interactive OpenCV tools (mouse, trackbars, video and webcam control), and ends with deep-learning detection and face recognition using YOLOv8.
 
@@ -16,7 +13,7 @@ A single Jupyter Notebook that builds a complete computer vision pipeline. It st
 
 ## Demo Video
 
-Face + screen walkthrough of the notebook, with live webcam demos and verbal explanations of each concept:
+walkthrough of the notebook, with live webcam demos and verbal explanations of each concept:
 
 **[Watch the project explanation](https://drive.google.com/file/d/1UaHayOldO99q4d6J5e3nsjtpFxA5xKGl/view?usp=sharing)**
 
@@ -79,7 +76,6 @@ CV_pr/
 | <img src="data/images/bus.jpg" width="110"> | `bus.jpg` | Drawing, YOLO detection, threshold tuning | [Ultralytics sample](https://ultralytics.com/images/bus.jpg) |
 | <img src="data/images/home.jpg" width="150"> | `home.jpg` | Transformations, interpolation, convolutions | [OpenCV samples](https://github.com/opencv/opencv/tree/master/samples/data) |
 | <img src="data/images/zidane.jpg" width="150"> | `zidane.jpg` | Cropping tool, face detection | [Ultralytics sample](https://ultralytics.com/images/zidane.jpg) |
-| | `unknown.png` | Face recognition and denoising test (a photo of the author) | Own photo |
 
 ### Video
 `data/videos/samples_data.avi` is a sample clip from the [OpenCV samples repository](https://github.com/opencv/opencv/tree/master/samples/data). The webcam is used for the live demos, and this clip is the fallback when no camera is available.
@@ -169,8 +165,6 @@ If no webcam is available, use the video fallback line that is commented in each
 
 ![Cropping tool](plots/cropping_tool.png)
 *Mouse cropping tool: drag to draw the box, release to crop and save.*
-
-The live webcam feed (size, FPS, brightness and contrast overlay) and the combined live GUI (mouse ROI selection, filter choice and brightness/contrast by trackbars, with recording) are shown running in the [demo video](#demo-video).
 
 **Codec comparison** (795 frames, 768x576, 10 FPS):
 
@@ -283,11 +277,9 @@ Python 3, OpenCV 5.0, Ultralytics YOLOv8, NumPy, Matplotlib, pandas, Jupyter Not
 
 ---
 
-
 ## Author
 
 **Harshal Vora**
 
 [![GitHub](https://img.shields.io/badge/GitHub-HarshalVora86-181717?logo=github)](https://github.com/HarshalVora86)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harshal%20Vora-0A66C2?logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harshal%20Vora-0A66C2?logo=linkedin)](https://www.linkedin.com/in/harshal-vora-344601251/)
